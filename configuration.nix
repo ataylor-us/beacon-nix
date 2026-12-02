@@ -98,7 +98,10 @@
     443
     53
   ];
-  networking.firewall.allowedUDPPorts = [ 53 ];
+  networking.firewall.allowedUDPPorts = [
+    53
+    443
+  ];
 
   security.sudo.extraConfig = ''
     Defaults pwfeedback
